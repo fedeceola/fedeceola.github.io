@@ -49,7 +49,89 @@
           </tbody></table>
           <table style="width:100%;border:0px;border-spacing:0px 0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
+      <tr onmouseout="kdpe_stop()" onmouseover="kdpe_start()">
+        <td style="padding:16px;width:20%;vertical-align:middle">
+          <div class="one">
+            <div class="two" id='kdpe_image'><video  width=100% height=100% muted autoplay loop>
+            <source src="images/kdpe.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+  
+            </video></div>
+            <img src='images/kdpe.png' width="160" style="margin-top: 22px;">
+          </div>
+          <script type="text/javascript">
+            function kdpe_start() {
+              document.getElementById('kdpe_image').style.opacity = "1";
+            }
+  
+            function kdpe_stop() {
+              document.getElementById('kdpe_image').style.opacity = "0";
+            }
+            kdpe_stop()
+          </script>
+        </td>
+        <td style="padding:16px;width:80%;vertical-align:middle">
+          <strong> KDPE: A Kernel Density Estimation Strategy for Diffusion Policy Trajectory Selection</strong>
+          <br>
+          <a href="https://andrearosasco.github.io/">Andrea Rosasco</a>,
+          <strong>Federico Ceola</strong>,
+          <a href="https://scholar.google.it/citations?user=8EKDQjcAAAAJ&hl=en">Giulia Pasquale</a>,
+          <a href="https://lornat75.github.io/">Lorenzo Natale</a>
+          <br>
+          <em>Conference on Robot Learning (CoRL)</em>, 2025
+          <br>
+          <a href="">Project Page</a>
+          /
+          <a href="">Paper</a>
+          /
+          <a href="">arXiv</a>
+          <p>
+            A new method to select Diffusion Policy action trajectories via Kernel Density Estimation. 
+          </p>
+        </td>
+      </tr>
 
+      <tr onmouseout="pchands_stop()" onmouseover="pchands_start()">
+        <td style="padding:16px;width:20%;vertical-align:middle">
+          <div class="one">
+            <div class="two" id='pchands_image'><video  width=100% height=100% muted autoplay loop>
+            <source src="images/pchands.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+  
+            </video></div>
+            <img src='images/pchands.png' width="160" style="margin-top: 22px;">
+          </div>
+          <script type="text/javascript">
+            function pchands_start() {
+              document.getElementById('pchands_image').style.opacity = "1";
+            }
+  
+            function pchands_stop() {
+              document.getElementById('pchands_image').style.opacity = "0";
+            }
+            pchands_stop()
+          </script>
+        </td>
+        <td style="padding:16px;width:80%;vertical-align:middle">
+          <strong> PCHands: PCA-based Hand Pose Synergy Representation on Manipulators with N-DoF</strong>
+          <br>
+          <a href="https://scholar.google.com/citations?user=jePmCqAAAAAJ&hl=en">En Yen Puang</a>,
+          <strong>Federico Ceola</strong>,
+          <a href="https://scholar.google.it/citations?user=8EKDQjcAAAAJ&hl=en">Giulia Pasquale</a>,
+          <a href="https://lornat75.github.io/">Lorenzo Natale</a>
+          <br>
+          <em>IEEE-RAS International Conference on Humanoid Robots (Humanoids)</em>, 2025
+          <br>
+          <a href="https://hsp-iit.github.io/PCHands/">Project Page</a>
+          /
+          <a href="">Paper</a>
+          /
+          <a href="">arXiv</a>
+          <p>
+            A novel approach for extracting hand postural synergies from a large set of manipulators using Anchor Description Format, C-VAE and PCA. 
+          </p>
+        </td>
+      </tr>
 
       <tr onmouseout="hannes_imitation_stop()" onmouseover="hannes_imitation_start()">
         <td style="padding:16px;width:20%;vertical-align:middle">
@@ -84,11 +166,11 @@
           <br>
           <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>, 2025
           <br>
-          <a href="">Project Page</a>
+          <a href="https://hsp-iit.github.io/HannesImitation/">Project Page</a>
           /
           <a href="">Paper</a>
           /
-          <a href="">arXiv</a>
+          <a href="https://arxiv.org/pdf/2508.00491">arXiv</a>
           <p>
       Grasping objects with the Hannes Prosthesis via Imitation Learning from eye-in-hand camera. 
           </p>
